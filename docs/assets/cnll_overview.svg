@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 450" width="1000" height="450">
+<title>CNLL method overview</title>
+<rect x="0" y="0" width="1000" height="450" fill="#ffffff"/>
+<rect x="20" y="170" width="140" height="100" rx="10" ry="10" fill="#f6f8fa" stroke="#424a53" stroke-width="1.6"/>
+<text x="90.0" y="206.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2328">Noisy stream</text>
+<text x="90.0" y="225.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">tasks arrive</text>
+<text x="90.0" y="244.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">class-incremental splits</text>
+<rect x="200" y="170" width="150" height="100" rx="10" ry="10" fill="#eef4fb" stroke="#3b6ea5" stroke-width="1.6"/>
+<text x="275.0" y="206.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2328">Delay buffer D</text>
+<text x="275.0" y="225.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">fixed size</text>
+<text x="275.0" y="244.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">warm-up (CE) when full</text>
+<rect x="390" y="170" width="170" height="100" rx="10" ry="10" fill="#fff8e6" stroke="#b7791f" stroke-width="1.6"/>
+<text x="475.0" y="206.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2328">Purification</text>
+<text x="475.0" y="225.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">masked MSE loss l_i</text>
+<text x="475.0" y="244.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">threshold = mean(l)</text>
+<rect x="600" y="40" width="170" height="90" rx="10" ry="10" fill="#eefaf1" stroke="#2f8a4c" stroke-width="1.6"/>
+<text x="685.0" y="71.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2328">Clean buffer C</text>
+<text x="685.0" y="90.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">+ replay B_C</text>
+<text x="685.0" y="109.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">lowest-loss N1 samples</text>
+<rect x="600" y="310" width="170" height="90" rx="10" ry="10" fill="#fff5f5" stroke="#cf3a3a" stroke-width="1.6"/>
+<text x="685.0" y="341.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2328">Noisy buffer N</text>
+<text x="685.0" y="360.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">+ replay B_N</text>
+<text x="685.0" y="379.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">highest-loss N2 samples</text>
+<rect x="600" y="175" width="170" height="90" rx="10" ry="10" fill="#f6f8fa" stroke="#424a53" stroke-width="1.6"/>
+<text x="685.0" y="206.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2328">S = C ∪ B_C</text>
+<text x="685.0" y="225.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">U = N ∪ B_N</text>
+<text x="685.0" y="244.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">labeled / unlabeled</text>
+<rect x="810" y="165" width="170" height="110" rx="10" ry="10" fill="#f6f2fd" stroke="#6f42c1" stroke-width="1.6"/>
+<text x="895.0" y="196.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2328">SSL fine-tuning</text>
+<text x="895.0" y="215.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">L = Lx + λU·LU + λr·Lreg</text>
+<text x="895.0" y="234.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">label refinement, Mix-up</text>
+<text x="895.0" y="253.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">(FixMatch-style)</text>
+<path d="M160,220 L200,220" fill="none" stroke="#424a53" stroke-width="1.6"/>
+<polygon points="200,220 191.0,224.5 191.0,215.5" fill="#424a53"/>
+<path d="M350,220 L390,220" fill="none" stroke="#424a53" stroke-width="1.6"/>
+<polygon points="390,220 381.0,224.5 381.0,215.5" fill="#424a53"/>
+<path d="M560,200 L600,90" fill="none" stroke="#424a53" stroke-width="1.6"/>
+<polygon points="600,90 601.2,100.0 592.7,96.9" fill="#424a53"/>
+<path d="M560,240 L600,355" fill="none" stroke="#424a53" stroke-width="1.6"/>
+<polygon points="600,355 592.8,348.0 601.3,345.0" fill="#424a53"/>
+<path d="M685,130 L685,175" fill="none" stroke="#424a53" stroke-width="1.6"/>
+<polygon points="685,175 680.5,166.0 689.5,166.0" fill="#424a53"/>
+<path d="M685,310 L685,265" fill="none" stroke="#424a53" stroke-width="1.6"/>
+<polygon points="685,265 689.5,274.0 680.5,274.0" fill="#424a53"/>
+<path d="M770,220 L810,220" fill="none" stroke="#424a53" stroke-width="1.6"/>
+<polygon points="810,220 801.0,224.5 801.0,215.5" fill="#424a53"/>
+<rect x="810" y="320" width="170" height="80" rx="10" ry="10" fill="#f6f8fa" stroke="#424a53" stroke-width="1.6"/>
+<text x="895.0" y="355.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2328">Evaluation</text>
+<text x="895.0" y="374.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">all tasks seen so far</text>
+<path d="M895,275 L895,320" fill="none" stroke="#424a53" stroke-width="1.6"/>
+<polygon points="895,320 890.5,311.0 899.5,311.0" fill="#424a53"/>
+</svg>
