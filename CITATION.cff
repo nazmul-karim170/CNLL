@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "CNLL: A Semi-Supervised Approach for Continual Noisy Label Learning"
+type: software
+repository-code: "https://github.com/nazmul-karim170/CNLL"
+license: MIT
+authors:
+  - family-names: Karim
+    given-names: Nazmul
+  - family-names: Khalid
+    given-names: Umar
+  - family-names: Esmaeili
+    given-names: Ashkan
+  - family-names: Rahnavard
+    given-names: Nazanin
+identifiers:
+  - type: other
+    value: "arXiv:2204.09881"
+    description: arXiv preprint
+preferred-citation:
+  type: conference-paper
+  title: "CNLL: A Semi-Supervised Approach for Continual Noisy Label Learning"
+  authors:
+    - family-names: Karim
+      given-names: Nazmul
+    - family-names: Khalid
+      given-names: Umar
+    - family-names: Esmaeili
+      given-names: Ashkan
+    - family-names: Rahnavard
+      given-names: Nazanin
+  collection-title: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops"
+  year: 2022
+  start: 3878
+  end: 3888
+  url: "https://openaccess.thecvf.com/content/CVPR2022W/CLVision/html/Karim_CNLL_A_Semi-Supervised_Approach_for_Continual_Noisy_Label_Learning_CVPRW_2022_paper.html"
